@@ -1,0 +1,11 @@
+{
+ "commit": "70128ab09e9aa3fd3aa13b26d24b6609846404dc",
+ "files": {
+  "_config.yml": "ea606215e21f31f088fb840ee660035775dba322f6a970ca9c8a6becfd9dddef",
+  "docs/GLOSSARY.md": "35d1bf96898e23863a10fcc2d4440802c8c23db91d4fcba704e44505e0ea7860",
+  "docs/INSTALL.md": "dc623e7782345db13b00c0d5ca3005642c914806571bf99bb95cc238e5de8e21",
+  "docs/PROVENANCE.md": "d9ef8b76069090528b8b01f50e54791877ac3ff9c2c715c8fc061affbd87fb32",
+  "docs/THIRD-PARTY.md": "bb142a421caf399fe0de15c1f1025993a66d2fda9f345fbac752886c40acc075",
+  "index.md": "3d8e668213ade47d20e87b209d2b79c3b8e207df775d569ecd479f2599bcf79a"
+ }
+}
